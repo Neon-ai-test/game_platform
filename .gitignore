@@ -1,0 +1,86 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# 虚拟环境
+.venv/
+venv/
+ENV/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# 数据库（包含敏感数据）
+*.db
+*.sqlite
+*.sqlite3
+data/*.db
+data/platform.db
+
+# 游戏数据
+data/
+!data/.gitkeep
+
+# 日志
+*.log
+
+# 打包文件
+*.spec
+dist/
+build/
+
+# 操作系统
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# 临时文件
+*.tmp
+*.bak
+*.cache
+
+# 用户配置和敏感信息
+*.env
+.env
+.env.local
+config.local.py
+secrets.py
+
+# AI配置（可能包含API密钥）
+ai_secrets.py
+api_keys.txt
+
+# 用户个人数据
+user_data/
+saves/
+screenshots/
+
+# 测试文件
+test_*.py
+*_test.py
+debug_*.py
+*_debug.py
+temp_*.py
